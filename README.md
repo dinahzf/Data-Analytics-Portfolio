@@ -1,7 +1,7 @@
 # Data Analytics Portfolio
 
 Hi, I'm Dinah Zhahirah Febriyanti, a Statistics graduate from Universitas Sebelas Maret
-focused on Data & AI. This portfolio brings together four projects that turn raw data into
+focused on Data & AI. This portfolio brings together projects that turn raw data into
 insights, from text mining and NLP to clustering and dashboard design.
 
 ## Skills
