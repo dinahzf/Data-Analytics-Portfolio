@@ -12,22 +12,22 @@ insights, from text mining and NLP to clustering and dashboard design.
 
 ## Project Overview
 
-### 1. [Cetaphil Reformulation Review Analysis: Dynamic Topic Modeling with LDA & BERTopic](https://github.com/USERNAME/cetaphil-reformulation-topic-modeling)
+### 1. [Cetaphil Reformulation Review Analysis: Dynamic Topic Modeling with LDA & BERTopic](https://github.com/dinahzf/cetaphil-reformulation-topic-modeling)
 Tracks how customer discussions on a skincare cleanser changed before and after its
 reformulation, using 7,097 Indonesian reviews and two dynamic topic models.
 - **Tools:** Python, Selenium, Gensim, BERTopic
 
-### 2. [Dimensional Aspect Sentiment Extraction: RoBERTa Pipeline vs Qwen LLM](https://github.com/USERNAME/dimaste-roberta-vs-qwen)
+### 2. [Dimensional Aspect Sentiment Extraction: RoBERTa Pipeline vs Qwen LLM](https://github.com/dinahzf/dimaste-roberta-vs-qwen)
 Compares a classic transformer pipeline with a fine-tuned LLM for extracting
 (aspect, opinion, valence-arousal) triplets from English reviews.
 - **Tools:** Python, PyTorch, Hugging Face, QLoRA, Unsloth
 
-### 3. [MBG Distribution Mapping: Hierarchical Clustering & Interactive Dashboard](https://github.com/USERNAME/mbg-clustering-dashboard)
+### 3. [MBG Distribution Mapping: Hierarchical Clustering & Interactive Dashboard](https://github.com/dinahzf/mbg-clustering-dashboard)
 Groups 485 Indonesian districts/cities into priority clusters for the Free Nutritious
 Meal program and publishes the result as an interactive map.
 - **Tools:** Python, SciPy, Streamlit, Folium
 
-### 4. [Employment & Poverty in Indonesia: Interactive Dashboard Analysis (2019–2023)](https://github.com/USERNAME/employment-poverty-dashboard)
+### 4. [Employment & Poverty in Indonesia: Interactive Dashboard Analysis (2019–2023)](https://github.com/dinahzf/employment-poverty-dashboard)
 A Tableau dashboard exploring how employment conditions and poverty relate across
 Indonesia's 38 provinces.
 - **Tools:** Tableau
