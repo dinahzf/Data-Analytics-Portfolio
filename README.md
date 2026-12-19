@@ -4,7 +4,7 @@ Hi, I'm Dinah Zhahirah Febriyanti, a Statistics graduate from Universitas Sebela
 focused on Data & AI. This portfolio brings together four projects that turn raw data into
 insights, from text mining and NLP to clustering and dashboard design.
 
-## Skills at a Glance
+## Skills
 - **Languages & Analysis:** Python, SQL
 - **NLP & ML:** Topic modeling (LDA, BERTopic), transformer fine-tuning, LLM fine-tuning (QLoRA), hierarchical clustering
 - **Visualization & Apps:** Tableau, Streamlit, Folium
