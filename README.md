@@ -35,5 +35,5 @@ Indonesia's 38 provinces.
 - **Tools:** Tableau
 
 ## Connect with Me
-- LinkedIn: https://www.linkedin.com/in/dinahzf/
-- Email: dinah.zhahirah@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/dinahzf/)
+- [Email](dinah.zhahirah@gmail.com)
