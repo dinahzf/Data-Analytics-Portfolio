@@ -8,7 +8,7 @@ insights, from text mining and NLP to clustering and dashboard design.
 - **Languages & Analysis:** Python, SQL
 - **NLP & ML:** Topic modeling (LDA, BERTopic), transformer fine-tuning, LLM fine-tuning (QLoRA), hierarchical clustering
 - **Visualization & Apps:** Tableau, Streamlit, Folium
-- **Statistics:** Cluster validation, multicollinearity checks, regression, evaluation metrics
+- **Statistics:** Clustering, forecasting, regression
 
 ## Project Overview
 
