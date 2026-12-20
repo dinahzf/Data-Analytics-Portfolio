@@ -16,11 +16,13 @@ insights, from text mining and NLP to clustering and dashboard design.
 Tracks how customer discussions on a skincare cleanser changed before and after its
 reformulation, using 7,097 Indonesian reviews and two dynamic topic models.
 - **Tools:** Python, Selenium, Gensim, BERTopic
+<img width="3880" height="3320" alt="Cetaphil-Review-Analysis-slides" src="https://github.com/user-attachments/assets/aa31c32f-8387-470e-a6c3-e48cd1491034" />
 
 ### 2. [Dimensional Aspect Sentiment Extraction: RoBERTa Pipeline vs Qwen LLM](https://github.com/dinahzf/DimASTE-Roberta-vs-Qwen)
 Compares a classic transformer pipeline with a fine-tuned LLM for extracting
 (aspect, opinion, valence-arousal) triplets from English reviews.
 - **Tools:** Python, PyTorch, Hugging Face, QLoRA, Unsloth
+<img width="3880" height="3320" alt="DimASTE-BERT-LLM-slides" src="https://github.com/user-attachments/assets/53d3b7c6-630b-490a-a32a-8c369542c65c" />
 
 ### 3. [MBG Distribution Mapping: Hierarchical Clustering & Interactive Dashboard](https://github.com/dinahzf/MBG-Clustering-Dashboard)
 Groups 485 Indonesian districts/cities into priority clusters for the Free Nutritious
